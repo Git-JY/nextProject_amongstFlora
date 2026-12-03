@@ -7,7 +7,7 @@
 
 </table>
 
-<b>배포 URL: </b> [ :no_entry: 현재 이 웹페이지는 관련 서버의 유료화로 정상작동하지 않습니다.](https://next-project-amongst-flora.vercel.app/)
+<b>배포 URL: </b> [ :no_entry: 현재 이 웹페이지는 관련 서버의 유료화로 정상작동하지 않습니다.] <!--(https://next-project-amongst-flora.vercel.app/)-->
 <br><br>
 
 <hr>
